@@ -1,0 +1,1 @@
+console.log("Initializing WebXR session with Hand Tracking capability...");
